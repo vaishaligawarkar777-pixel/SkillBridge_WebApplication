@@ -3,43 +3,163 @@
 <head>
     <meta charset="UTF-8">
     <title>SkillBridge</title>
-    <link rel="stylesheet" href="{{url_for('static', filename='css/style.css')}}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=999">
 </head>
-<body class="body-image">
-
+<body>
+    <video class="home-bg-video" autoplay muted loop playsinline>
+    <source src="{{ url_for('static', filename='images/moving-img.mp4') }}" type="video/mp4">
+    </video>
    <nav>
-    <div class="logo">SkillBridge</div>
+    <div class="logo">
+        <span class="cap">🎓</span>
+        <span class="skill">Skill</span><span class="bridge">Bridge</span>
+    </div>
 
     <div class="nav-links">
-        <a href="/" class="nav-link">Home</a>
+        <a href="/" class="nav-link home-link">Home</a>
         <a href="#" class="nav-link">Jobs</a>
         <a href="#" class="nav-link">Skills</a>
         <a href="#" class="nav-link">Resume</a>
         <a href="#" class="nav-link">Login</a>
     </div>
+
    </nav>
     <section class="hero">
+
+    <div class="hero-image">
+        <img src="{{ url_for('static', filename='images/education-cap.png') }}"
+             alt="">
+    </div>
+
+    <div class="businessman-image">
+        <img src="{{ url_for('static', filename='images/Businessman.png') }}"
+            alt="Businessman working on laptop">
+    </div>
+
+    <div class="plant-image">
+        <img src="{{ url_for('static', filename='images/office-plant img.png')}}"
+             alt="Office Plant">
+    </div>
+
+    <div class="bulb-image">
+        <img src="{{ url_for('static', filename='images/bulb-image.png')}}"
+             alt="idea bulb">
+    </div>
+
+    <div class="resume-image">
+        <img src="{{ url_for('static', filename='images/resume.png')}}"
+             alt="resume details">
+    </div>
+
+    <div class="success-image">
+        <img src="{{ url_for('static', filename='images/successful.png')}}"
+            alt="successful image">
+    </div>
+
+      <div class="search-image">
+        <img src="{{ url_for('static', filename='images/search icon.png')}}"
+            alt="Search image">
+    </div>
+
+    <div class="connection-layer">
+        <!-- Curved connection arrows in this here -->
+    </div>
+
+    <div class="resume-connection"></div>
+
+    <div class="icon-connection"></div>
+
+
+
     <div class="hero-content">
+      <h1 class="journey-title">
+        <span class="journey-star">★</span>
+        Your Journey, Our Support
+        </h1>
 
+        <h1>
+           <span class="white-text">BUILD YOUR SKILLS.</span><br>
+           <span class="gold-text">FIND OPPORTUNITIES.</span><br>
+           <span class="blue-text">GROW YOUR CAREER.</span><br>
+        </h1>
 
-        <h2 class="welcome-text">Welcome to SkillBridge</h2>
-        <h1>BUILD YOUR SKILLS.<br>
-            FIND OPPORTUNITIES.<br>
-            GROW YOUR CAREER.</h1>
-
-        <p>Your journey from skills to career starts here.</p>
+        <p>Explore top jobs, build in-demand skills and take<br>
+            the next step towards your dream career.
+        </p>
 
         <div class="hero-buttons">
-            <a href="#" class="hero-btn">Explore Opportunities</a>
-
-            <a href="{{ url_for('upload') }}" class="hero-btn">
-                Upload Resume
+            <a href="#" class="hero-btn">
+                <span class="bag-icon">💼</span>
+                Explore Opportunities
             </a>
+
+           <a href="{{ url_for('upload') }}" class="hero-btn">
+                <span class="upload-arrow">↑</span>
+                <span>Upload Resume</span>
+           </a>
         </div>
+
     </div>
+
 </section>
+
+ <div class="hero-wave">
+    <svg
+        viewBox="0 0 1440 220"
+        preserveAspectRatio="none"
+        xmlns="http://www.w3.org/2000/svg"
+    >
+
+        <!-- Layer 1: Royal Blue -->
+        <path
+            class="wave-blue"
+            d="
+                M0 110
+                C180 180 330 190 500 145
+                C650 105 720 55 850 80
+                C1000 110 1080 175 1210 135
+                C1310 105 1370 65 1440 45
+                L1440 220
+                L0 220 Z
+            "
+        />
+
+        <!-- Layer 2: Bright Blue -->
+        <path
+            class="wave-light"
+            d="
+                M0 135
+                C180 200 330 205 505 160
+                C650 120 730 80 855 100
+                C1000 125 1080 190 1215 155
+                C1320 125 1380 85 1440 68
+                L1440 220
+                L0 220 Z
+            "
+        />
+
+        <!-- Layer 3: White Shining -->
+        <path
+            class="wave-white"
+            d="
+                M0 160
+                C170 215 325 220 510 180
+                C660 145 735 105 860 120
+                C1000 140 1090 205 1220 175
+                C1320 150 1380 110 1440 92
+                L1440 220
+                L0 220 Z
+            "
+        />
+
+    </svg>
+</div>
 <section class="why-skillbridge">
-    <h2>WHY SKILLBRIDGE?</h2>
+
+    <div class="why-heading">
+        <h2>WHY SKILLBRIDGE?</h2>
+        <p>Empowering you with the right tools to achieve your career goals.</p>
+    </div>
 
     <div class="feature-container">
 
@@ -62,9 +182,19 @@
         </div>
 
     </div>
+
 </section>
 <section class="how-it-works">
-    <h2>HOW IT WORKS</h2>
+
+    <div class="Work-heading">
+        <span class="journey-label">
+            YOUR CAREER JOURNEY
+        </span>
+
+        <h2>How It Works</h2>
+
+        <p>Three simple steps to your next opportunity.</p>
+    </div>
 
     <div class="steps-container">
 
@@ -87,6 +217,7 @@
         </div>
 
     </div>
+
 </section>
 <section class="career-cta">
     <h2>START YOUR CAREER TODAY</h2>
@@ -110,5 +241,27 @@
 
     <p class="copyright">© 2026 SkillBridge. All Rights Reserved.</p>
 </footer>
+
+<script>
+const img = document.querySelector('.businessman-image img');
+
+let rotated = false;
+
+img.addEventListener('dblclick', function() {
+
+    if (!rotated) {
+        // First double click: rotate upward
+        img.style.transform = 'rotate(180deg)';
+        rotated = true;
+
+    } else {
+        // Second double click: rotate back from opposite direction
+        img.style.transform = 'rotate(0deg)';
+        rotated = false;
+    }
+
+});
+</script>
+
 </body>
 </html>

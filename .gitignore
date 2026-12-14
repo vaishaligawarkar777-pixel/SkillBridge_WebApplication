@@ -1,0 +1,12 @@
+.idea/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+uploads/*
+
+static/images/brain-bulb_files/
+static/images/search icon_files/
+static/images/Professional Summary Writing_files/
+static/images/Professional Summary Writing.html
