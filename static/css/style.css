@@ -1261,38 +1261,158 @@ z-index:-1;
     transform: scale(0.95);
 }
 
-@media screen and (max-width: 768px) {
+/* MOBILE HERO FIX */
+
+@media (max-width: 768px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    html, body {
+        width: 100%;
+        overflow-x: hidden;
+        margin: 0;
+    }
+
+    nav {
+        width: 100%;
+        flex-direction: column;
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin: 0;
+        padding: 0;
+        gap: 10px;
+    }
+
+    .nav-link {
+        font-size: 13px;
+        margin: 0;
+    }
 
     .hero {
-        height: auto;
-        min-height: auto;
-        padding: 30px 20px;
-    }
-
-    .hero-container {
+        position: relative;
         display: flex;
         flex-direction: column;
-        text-align: center;
-    }
-
-    .hero-content {
         width: 100%;
-    }
-
-    .hero-content h1 {
-        font-size: 28px;
+        min-height: auto;
+        padding: 20px 15px 30px;
+        text-align: center;
+        overflow: hidden;
     }
 
     .hero-image {
-        position: static;
+        display: block;
         width: 100%;
-        max-width: 320px;
-        margin: auto;
+        height: clamp(260px, 81vw, 360px);
+        flex-shrink: 0;
     }
 
     .hero-image img {
+        display: none;
+    }
+
+    .businessman-image {
+        width: 70%;
+        max-width: 300px;
+        left: 50%;
+        top: 15px;
+        transform: translateX(-50%);
+    }
+
+    .plant-image {
+        left: 2%;
+        top: clamp(130px, 45vw, 225px);
+        width: 22%;
+        max-width: 100px;
+    }
+
+    .bulb-image {
+        left: 10%;
+        top: 20px;
+        width: 12%;
+        max-width: 55px;
+    }
+
+    .resume-image {
+        left: auto;
+        right: 4%;
+        top: 35px;
+        width: 20%;
+        max-width: 85px;
+    }
+
+    .success-image {
+        left: auto;
+        right: 3%;
+        top: clamp(130px, 45vw, 225px);
+        width: 22%;
+        max-width: 95px;
+    }
+
+    .search-image {
+        left: 3%;
+        top: 105px;
+        width: 12%;
+        max-width: 50px;
+    }
+
+    .businessman-image img,
+    .plant-image img,
+    .bulb-image img,
+    .resume-image img,
+    .success-image img,
+    .search-image img {
         width: 100%;
         height: auto;
-        object-fit: contain;
+    }
+
+    .connection-layer,
+    .resume-connection,
+    .icon-connection {
+        display: none;
+    }
+
+    .hero-content {
+        position: relative;
+        width: 100%;
+        text-align: center;
+        z-index: 6;
+    }
+
+    .hero-content h1 {
+        font-size: 26px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-content h1.journey-title {
+        font-size: 14px !important;
+        padding: 10px 15px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero-wave {
+        width: 100%;
+        margin-top: 0;
+        height: 55px;
+    }
+
+    .career-cta {
+        margin: 20px 15px;
+        padding: 30px 15px;
     }
 }
