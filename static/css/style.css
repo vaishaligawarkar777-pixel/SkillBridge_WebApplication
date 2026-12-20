@@ -1260,3 +1260,39 @@ z-index:-1;
 .apply-btn:active{
     transform: scale(0.95);
 }
+
+@media screen and (max-width: 768px) {
+
+    .hero {
+        height: auto;
+        min-height: auto;
+        padding: 30px 20px;
+    }
+
+    .hero-container {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-image {
+        position: static;
+        width: 100%;
+        max-width: 320px;
+        margin: auto;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+}
