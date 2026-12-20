@@ -1450,3 +1450,32 @@ z-index:-1;
         justify-self: center;
     }
 }
+
+/* Mobile Performance Optimization */
+
+@media (max-width: 768px) {
+
+    .home-bg-video {
+        display: none;
+    }
+
+    body {
+        background: linear-gradient(
+            135deg, #020617, #0f172a, #1e40af
+        );
+    }
+
+    .businessman-image img,
+    .bulb-image img,
+    .resume-image img,
+    .success-image img,
+    .search-image img {
+        filter: none !important;
+        animation: none !important;
+        transition: none !important;
+    }
+
+    nav::after {
+        animation: none !important;
+    }
+}
