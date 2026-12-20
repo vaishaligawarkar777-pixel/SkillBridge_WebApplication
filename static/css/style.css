@@ -1455,10 +1455,6 @@ z-index:-1;
 
 @media (max-width: 768px) {
 
-    .home-bg-video {
-        display: none;
-    }
-
     body {
         background: linear-gradient(
             135deg, #020617, #0f172a, #1e40af
@@ -1474,8 +1470,25 @@ z-index:-1;
         animation: none !important;
         transition: none !important;
     }
+}
+/* for the golden line moving smoothly */
+
+@media (max-width: 768px) {
 
     nav::after {
-        animation: none !important;
+        left: 0;
+        width: 180px;
+        animation: smoothGoldenLine 4s linear infinite;
+        will-change: transform;
+    }
+
+    @keyframes smoothGoldenLine {
+        from {
+            transform: translateX(-100%);
+        }
+
+        to {
+            transform: translateX(100vw);
+        }
     }
 }
